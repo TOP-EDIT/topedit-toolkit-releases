@@ -1,0 +1,5 @@
+{
+  "version": "1.0.2",
+  "downloadUrl": "https://github.com/TOP-EDIT/topedit-toolkit-releases/releases/tag/v1.0.1-test",
+  "releaseNotes": "MP4 downloads now prefer the highest available quality up to 1080p."
+}
