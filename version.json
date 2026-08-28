@@ -1,5 +1,5 @@
 {
-  "version": "1.0.2",
-  "downloadUrl": "https://github.com/TOP-EDIT/topedit-toolkit-releases/releases/tag/v1.0.1-test",
-  "releaseNotes": "MP4 downloads now prefer the highest available quality up to 1080p."
+  "version": "1.0.3",
+  "downloadUrl": "https://github.com/TOP-EDIT/topedit-toolkit-releases/releases/tag/v1.0.2-test",
+  "releaseNotes": "MP4 format selection now prioritizes resolution before codec preference, up to 1080p."
 }
